@@ -28,5 +28,10 @@
   "echecs": 0,
   "message": "",
   "depuis": null
+ },
+ "yahoo:EURUSD=X": {
+  "echecs": 1,
+  "depuis": "2026-12-15T17:24+01:00",
+  "message": "eurusd : pas de cours"
  }
 }

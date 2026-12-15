@@ -1,9 +1,9 @@
 {
  "indice:MSCI Europe": {
   "nom": "MSCI Europe",
-  "niveau": 103.64,
-  "var_j": -1.22,
-  "ytd": 10.26,
+  "niveau": 103.7,
+  "var_j": -1.16,
+  "ytd": 10.32,
   "serie_ytd": [
    0.0,
    0.64,
@@ -65,7 +65,7 @@
    11.91,
    14.23,
    12.53,
-   10.26
+   10.32
   ],
   "date": "2026-12-15T17:00",
   "proxy": "ETF iShares Core MSCI Europe EUR (Acc), Xetra : dividendes reinvestis",
@@ -73,9 +73,9 @@
  },
  "indice:S&P 500": {
   "nom": "S&P 500",
-  "niveau": 6964.93,
-  "var_j": -0.28,
-  "ytd": 1.74,
+  "niveau": 6975.76,
+  "var_j": -0.13,
+  "ytd": 1.9,
   "serie_ytd": [
    0.0,
    0.19,
@@ -137,7 +137,7 @@
    7.29,
    6.6,
    2.94,
-   1.74
+   1.9
   ],
   "date": "2026-12-15T17:15",
   "proxy": null,
@@ -145,9 +145,9 @@
  },
  "indice:Nasdaq 100": {
   "nom": "Nasdaq 100",
-  "niveau": 26057.64,
-  "var_j": 0.41,
-  "ytd": 3.2,
+  "niveau": 26107.6,
+  "var_j": 0.6,
+  "ytd": 3.4,
   "serie_ytd": [
    0.0,
    -0.17,
@@ -209,7 +209,7 @@
    7.19,
    6.52,
    2.89,
-   3.2
+   3.4
   ],
   "date": "2026-12-15T17:15",
   "proxy": null,
@@ -217,9 +217,9 @@
  },
  "indice:MSCI EM": {
   "nom": "MSCI EM",
-  "niveau": 53.91,
-  "var_j": -2.14,
-  "ytd": 2.76,
+  "niveau": 53.96,
+  "var_j": -2.05,
+  "ytd": 2.86,
   "serie_ytd": [
    0.0,
    2.0,
@@ -281,21 +281,21 @@
    9.63,
    8.75,
    5.81,
-   2.76
+   2.86
   ],
   "date": "2026-12-15T17:00",
   "proxy": "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis",
   "etat": "ok"
  },
  "us10": {
-  "niveau": 4.857,
+  "niveau": 4.861,
   "var_pb": 0,
   "date": "2026-12-15T17:05",
   "etat": "ok"
  },
  "vix": {
-  "niveau": 25.2,
-  "var_pct": 2.23,
+  "niveau": 24.8,
+  "var_pct": 0.69,
   "date": "2026-12-15T17:00",
   "etat": "ok"
  },
@@ -313,13 +313,13 @@
  },
  "brent": {
   "niveau": 82.0,
-  "var_pct": -3.27,
+  "var_pct": -3.31,
   "date": "2026-12-15T17:00",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3718.0,
-  "var_pct": 0.78,
+  "niveau": 3717.0,
+  "var_pct": 0.75,
   "date": "2026-12-15T17:00",
   "etat": "ok"
  },
