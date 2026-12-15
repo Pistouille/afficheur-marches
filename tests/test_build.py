@@ -57,3 +57,16 @@ def test_alerte_apres_deux_echecs(tmp_path, monkeypatch):
     assert r.etat["fred"]["echecs"] == 2
     r.succes("fred")
     assert r.etat["fred"]["echecs"] == 0
+
+
+def test_ytd_repart_a_zero_au_nouvel_an():
+    import pandas as pd
+    from sources import yahoo
+    j = pd.Series([100.0, 101.0, 102.0], index=pd.to_datetime(["2026-12-29", "2026-12-30", "2026-12-31"]))
+    # 1er janvier (ferie) : dernier cours = cloture du 31/12 -> YTD 0 et courbe plate a 2 points
+    ytd, serie = yahoo.serie_ytd(j, 102.0, dt.date(2027, 1, 1))
+    assert ytd == 0.0 and serie == [0.0, 0.0]
+    # 4 janvier : premiere seance de 2027, base = cloture du 31/12/2026
+    j2 = pd.concat([j, pd.Series([104.04], index=pd.to_datetime(["2027-01-04"]))])
+    ytd, serie = yahoo.serie_ytd(j2, 104.04, dt.date(2027, 1, 4))
+    assert ytd == 2.0 and serie[0] == 0.0 and serie[-1] == 2.0
