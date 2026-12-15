@@ -16,7 +16,6 @@ INDICES = [
     # nom affiche, ticker, proxy (None si indice officiel)
     ("MSCI Europe", "EUNK.DE", "ETF iShares Core MSCI Europe EUR (Acc), Xetra : dividendes reinvestis"),
     ("S&P 500", "^GSPC", None),
-    ("Nasdaq 100", "^NDX", None),
     ("MSCI EM", "IEMA.L", "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis"),
 ]
 AUTRES = {"us10": "^TNX", "vix": "^VIX", "move": "^MOVE", "eurusd": "EURUSD=X", "brent": "BZ=F", "or": "GC=F"}

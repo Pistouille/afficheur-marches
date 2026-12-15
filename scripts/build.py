@@ -29,6 +29,7 @@ from sources import factset, macro, yahoo  # noqa: E402
 
 PARIS = ZoneInfo("Europe/Paris")
 TAILLE_MAX = 8 * 1024
+DEVISE = {"^GSPC": "USD", "EUNK.DE": "EUR", "IEMA.L": "USD"}
 
 
 def charger(nom, defaut):
@@ -111,6 +112,7 @@ def bloc_marches(run, today):
         if not err and len(x.get("serie_ytd") or []) < 2:
             err = "serie YTD vide"
         v = {k: x.get(k) for k in ("nom", "niveau", "var_j", "ytd", "serie_ytd", "date", "proxy")}
+        v["devise"] = DEVISE.get(x.get("ticker"), "")  # perfs dans la devise de cotation
         indices.append({**run.valider(f"indice:{x['nom']}", None if err else v, err, f"yahoo:{x.get('ticker', x['nom'])}"),
                         "nom": x["nom"]})
 
