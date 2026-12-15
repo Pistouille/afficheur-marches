@@ -4,7 +4,7 @@ on:
   schedule:
     # Toutes les 15 min en semaine, 7h-22h30 a Paris. Cron en UTC : 5h-21h59 UTC couvre
     # l'heure d'hiver (UTC+1 : 6h-21h30 UTC) et l'heure d'ete (UTC+2 : 5h-20h30 UTC).
-    - cron: "*/15 5-21 * * 1-5"
+    - cron: "4,19,34,49 5-21 * * 1-5"  # minutes decalees : GitHub saute souvent les runs a :00/:15
     # Run « lent » (FRED, Bund, OAT, FactSet) a 7h et 23h a Paris, week-end compris :
     # 5h/21h UTC en ete, 6h/22h UTC en hiver (les deux sont lances, sans inconvenient).
     - cron: "7 5,6,21,22 * * *"

@@ -6,6 +6,7 @@ Deux telechargements groupes par run :
 """
 import datetime as dt
 import math
+import time
 
 import pandas as pd
 import yfinance as yf
@@ -26,8 +27,8 @@ def _clean(s):
     return s[~s.index.duplicated(keep="last")]
 
 
-def telecharger(today):
-    tickers = [t for _, t, _ in INDICES] + list(AUTRES.values())
+def telecharger(today, tickers=None):
+    tickers = tickers or [t for _, t, _ in INDICES] + list(AUTRES.values())
     start = dt.date(today.year - 1, 12, 15)  # quelques jours avant le 1er janvier pour la base YTD
     daily = yf.download(tickers, start=start, interval="1d", auto_adjust=False, progress=False,
                         group_by="ticker", threads=True)
@@ -81,9 +82,26 @@ def serie_ytd(journalier, dernier, today, n=60):
 def collecter(today):
     """Renvoie {"indices": [...], "autres": {cle: point}} ; les controles sont faits par build.py."""
     daily, intra = telecharger(today)
+    tous = [t for _, t, _ in INDICES] + list(AUTRES.values())
+    # Yahoo omet parfois un ticker dans un telechargement groupe : on retente ceux-la un par un
+    seuls = {}
+    for t in tous:
+        if point(daily, intra, t, today) is None:
+            time.sleep(2)
+            try:
+                seuls[t] = telecharger(today, [t, "^GSPC"])  # 2 tickers : garde le format groupe par ticker
+            except Exception:
+                pass
+
+    def pt(t):
+        p = point(daily, intra, t, today)
+        if p is None and t in seuls:
+            p = point(*seuls[t], t, today)
+        return p
+
     indices = []
     for nom, t, proxy in INDICES:
-        p = point(daily, intra, t, today)
+        p = pt(t)
         if not p:
             indices.append({"nom": nom, "ticker": t, "proxy": proxy, "erreur": "pas de cours"})
             continue
@@ -93,7 +111,7 @@ def collecter(today):
                         "ytd": ytd, "serie_ytd": serie, "date": p["heure"]})
     autres = {}
     for k, t in AUTRES.items():
-        p = point(daily, intra, t, today)
+        p = pt(t)
         if p:
             p.pop("journalier")
             autres[k] = p
