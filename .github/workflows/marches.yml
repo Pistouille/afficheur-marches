@@ -1,0 +1,65 @@
+name: marches
+
+on:
+  schedule:
+    # Toutes les 15 min en semaine, 7h-22h30 a Paris. Cron en UTC : 5h-21h59 UTC couvre
+    # l'heure d'hiver (UTC+1 : 6h-21h30 UTC) et l'heure d'ete (UTC+2 : 5h-20h30 UTC).
+    - cron: "*/15 5-21 * * 1-5"
+    # Run « lent » (FRED, Bund, OAT, FactSet) a 7h et 23h a Paris, week-end compris :
+    # 5h/21h UTC en ete, 6h/22h UTC en hiver (les deux sont lances, sans inconvenient).
+    - cron: "7 5,6,21,22 * * *"
+  workflow_dispatch:
+    inputs:
+      lent:
+        description: "Interroger aussi les sources quotidiennes (FRED, Bund, OAT, FactSet)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: marches
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests (rien n'est publie s'ils echouent)
+        run: python -m pytest -q
+      - name: Construction de marches.json
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BDF_API_KEY: ${{ secrets.BDF_API_KEY }}
+          TZ: Europe/Paris
+        run: |
+          if [ "${{ github.event.schedule }}" = "7 5,6,21,22 * * *" ] || [ "${{ inputs.lent }}" = "true" ]; then
+            python scripts/build.py --lent
+          else
+            python scripts/build.py
+          fi
+      - name: Alertes (issues GitHub)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/alertes.py
+      - name: Commit si une donnee a change
+        run: |
+          git config user.name "afficheur-marches-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "rien de nouveau"
+          else
+            git commit -m "donnees $(date +'%Y-%m-%d %H:%M')"
+            git push
+          fi

@@ -1,0 +1,3 @@
+{
+ "_aide": "Remplir un champ pour remplacer la source. Ex. : {\"per\": {\"bpa_fwd\": 425.0}} ou {\"eco_us\": {\"nfp_k\": -10}}. Laisser {} pour revenir aux sources."
+}

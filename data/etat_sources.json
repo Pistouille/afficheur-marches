@@ -1,0 +1,32 @@
+{
+ "yahoo": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ },
+ "bundesbank": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ },
+ "webstat": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ },
+ "fred": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ },
+ "factset": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ },
+ "factset_fraicheur": {
+  "echecs": 0,
+  "message": "",
+  "depuis": null
+ }
+}
