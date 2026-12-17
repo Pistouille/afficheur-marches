@@ -74,9 +74,9 @@
  },
  "indice:S&P 500": {
   "nom": "S&P 500",
-  "niveau": 7162.64,
-  "var_j": 2.7,
-  "ytd": 4.63,
+  "niveau": 7198.04,
+  "var_j": 3.21,
+  "ytd": 5.15,
   "serie_ytd": [
    0.0,
    0.19,
@@ -138,9 +138,9 @@
    8.12,
    6.01,
    2.03,
-   4.63
+   5.15
   ],
-  "date": "2026-12-17T18:15",
+  "date": "2026-12-17T21:45",
   "proxy": null,
   "devise": "USD",
   "etat": "ok"
@@ -291,39 +291,39 @@
   "etat": "ok"
  },
  "us10": {
-  "niveau": 4.977,
+  "niveau": 4.971,
   "var_pb": 8,
-  "date": "2026-12-17T17:50",
+  "date": "2026-12-17T20:50",
   "etat": "ok"
  },
  "vix": {
-  "niveau": 20.8,
-  "var_pct": -12.45,
-  "date": "2026-12-17T18:00",
+  "niveau": 20.2,
+  "var_pct": -14.98,
+  "date": "2026-12-17T22:00",
   "etat": "ok"
  },
  "move": {
   "niveau": 87.0,
-  "var_pct": 0.09,
-  "date": "2026-12-17T18:00",
+  "var_pct": 0.06,
+  "date": "2026-12-17T21:45",
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0717,
-  "var_pct": -0.4,
-  "date": "2026-12-17T18:15",
+  "niveau": 1.073,
+  "var_pct": -0.28,
+  "date": "2026-12-17T22:15",
   "etat": "ok"
  },
  "brent": {
   "niveau": 87.5,
-  "var_pct": 1.51,
-  "date": "2026-12-17T18:00",
+  "var_pct": 1.54,
+  "date": "2026-12-17T22:00",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3707.0,
-  "var_pct": 1.88,
-  "date": "2026-12-17T18:00",
+  "niveau": 3720.0,
+  "var_pct": 2.23,
+  "date": "2026-12-17T22:00",
   "etat": "ok"
  },
  "bund10": {
@@ -368,8 +368,8 @@
  },
  "per": {
   "type": "forward 12 mois",
-  "valeur": 16.9,
-  "date": "2026-12-17T18:15",
+  "valeur": 17.0,
+  "date": "2026-12-17T21:45",
   "pe_factset": 16.6,
   "moy5": 19.7,
   "moy10": 19.1,
