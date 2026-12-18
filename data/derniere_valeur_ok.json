@@ -309,21 +309,21 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0727,
-  "var_pct": -0.3,
-  "date": "2026-12-18T01:15",
+  "niveau": 1.073,
+  "var_pct": -0.28,
+  "date": "2026-12-18T01:45",
   "etat": "ok"
  },
  "brent": {
   "niveau": 87.3,
-  "var_pct": 1.29,
-  "date": "2026-12-18T01:00",
+  "var_pct": 1.35,
+  "date": "2026-12-18T01:30",
   "etat": "ok"
  },
  "or": {
   "niveau": 3709.0,
-  "var_pct": 1.92,
-  "date": "2026-12-18T01:00",
+  "var_pct": 1.94,
+  "date": "2026-12-18T01:30",
   "etat": "ok"
  },
  "bund10": {
