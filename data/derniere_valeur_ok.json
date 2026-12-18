@@ -1,9 +1,9 @@
 {
  "indice:MSCI Europe": {
   "nom": "MSCI Europe",
-  "niveau": 105.08,
-  "var_j": 1.02,
-  "ytd": 11.79,
+  "niveau": 105.12,
+  "var_j": 1.06,
+  "ytd": 11.83,
   "serie_ytd": [
    0.0,
    0.64,
@@ -65,7 +65,7 @@
    14.0,
    13.96,
    10.32,
-   11.79
+   11.83
   ],
   "date": "2026-12-18T17:15",
   "proxy": "ETF iShares Core MSCI Europe EUR (Acc), Xetra : dividendes reinvestis",
@@ -74,9 +74,9 @@
  },
  "indice:S&P 500": {
   "nom": "S&P 500",
-  "niveau": 7302.6,
-  "var_j": 1.47,
-  "ytd": 6.68,
+  "niveau": 7292.34,
+  "var_j": 1.33,
+  "ytd": 6.53,
   "serie_ytd": [
    0.0,
    0.19,
@@ -138,9 +138,9 @@
    8.19,
    6.03,
    0.7,
-   6.68
+   6.53
   ],
-  "date": "2026-12-18T17:30",
+  "date": "2026-12-18T21:45",
   "proxy": null,
   "devise": "USD",
   "etat": "ok"
@@ -219,9 +219,9 @@
  },
  "indice:MSCI EM": {
   "nom": "MSCI EM",
-  "niveau": 55.78,
-  "var_j": -0.45,
-  "ytd": 6.33,
+  "niveau": 55.85,
+  "var_j": -0.32,
+  "ytd": 6.46,
   "serie_ytd": [
    0.0,
    2.0,
@@ -283,7 +283,7 @@
    9.86,
    8.14,
    2.84,
-   6.33
+   6.46
   ],
   "date": "2026-12-18T17:15",
   "proxy": "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis",
@@ -291,39 +291,39 @@
   "etat": "ok"
  },
  "us10": {
-  "niveau": 4.977,
+  "niveau": 4.979,
   "var_pb": 1,
-  "date": "2026-12-18T17:20",
+  "date": "2026-12-18T20:50",
   "etat": "ok"
  },
  "vix": {
-  "niveau": 18.2,
-  "var_pct": -10.65,
-  "date": "2026-12-18T17:15",
+  "niveau": 17.5,
+  "var_pct": -14.13,
+  "date": "2026-12-18T21:30",
   "etat": "ok"
  },
  "move": {
-  "niveau": 88.0,
-  "var_pct": 0.39,
-  "date": "2026-12-18T17:15",
+  "niveau": 87.0,
+  "var_pct": -0.91,
+  "date": "2026-12-18T21:30",
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0689,
-  "var_pct": 0.17,
-  "date": "2026-12-18T17:30",
+  "niveau": 1.0678,
+  "var_pct": 0.06,
+  "date": "2026-12-18T21:45",
   "etat": "ok"
  },
  "brent": {
-  "niveau": 88.0,
-  "var_pct": -1.82,
-  "date": "2026-12-18T17:15",
+  "niveau": 88.1,
+  "var_pct": -1.8,
+  "date": "2026-12-18T21:30",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3668.0,
-  "var_pct": -1.8,
-  "date": "2026-12-18T17:15",
+  "niveau": 3671.0,
+  "var_pct": -1.7,
+  "date": "2026-12-18T21:30",
   "etat": "ok"
  },
  "bund10": {
@@ -370,7 +370,7 @@
  "per": {
   "type": "forward 12 mois",
   "valeur": 17.2,
-  "date": "2026-12-18T17:30",
+  "date": "2026-12-18T21:45",
   "pe_factset": 16.6,
   "moy5": 19.7,
   "moy10": 19.1,
