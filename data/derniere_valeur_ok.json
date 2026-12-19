@@ -315,14 +315,14 @@
   "etat": "ok"
  },
  "brent": {
-  "niveau": 88.2,
-  "var_pct": -1.59,
+  "niveau": 87.8,
+  "var_pct": -2.07,
   "date": "2026-12-18T22:45",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3675.0,
-  "var_pct": -1.59,
+  "niveau": 3678.0,
+  "var_pct": -1.52,
   "date": "2026-12-18T22:45",
   "etat": "ok"
  },
