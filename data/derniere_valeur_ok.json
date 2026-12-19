@@ -327,23 +327,23 @@
   "etat": "ok"
  },
  "bund10": {
-  "niveau": 3.21,
+  "niveau": 3.25,
   "var_pb": 4,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat10": {
-  "niveau": 4.488,
-  "var_pb": 8,
-  "date": "2026-12-17",
+  "niveau": 4.516,
+  "var_pb": 3,
+  "date": "2026-12-18",
   "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat_bund_pb": {
-  "niveau": 128,
-  "var_pb": 4,
-  "date": "2026-12-17",
+  "niveau": 127,
+  "var_pb": -1,
+  "date": "2026-12-18",
   "etat": "ok"
  },
  "eco_us": {
@@ -356,28 +356,28 @@
   "etat": "ok"
  },
  "factset": {
-  "pe": 16.6,
+  "pe": 16.9,
   "moy5": 19.7,
   "moy10": 19.1,
-  "bpa_fwd": 424.49,
-  "cloture": 7046.57,
-  "date_cours": "2026-12-10",
-  "date_cours_estimee": false,
-  "date_edition": "2026-12-11",
-  "source": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
-  "phrase": "forward 12-month P/E ratio for the S&P 500 is 16.6. This P/E ratio is below the 5-year average (19.7) and below the 10-year average (19.1). • Earnings Scorecard: For Q4 2026 (with 3 S&P 500 companies reporting actual res"
+  "bpa_fwd": 425.83,
+  "cloture": 7196.60009765625,
+  "date_cours": "2026-12-17",
+  "date_cours_estimee": true,
+  "date_edition": "2026-12-18",
+  "source": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
+  "phrase": "forward 12-month P/E ratio for the S&P 500 is 16.9. This P/E ratio is below the 5-year average (19.7) and below the 10-year average (19.1). To receive this report via e-mail or view other articles with FactSet content, p"
  },
  "per": {
   "type": "forward 12 mois",
-  "valeur": 17.2,
+  "valeur": 17.1,
   "date": "2026-12-18T21:45",
-  "pe_factset": 16.6,
+  "pe_factset": 16.9,
   "moy5": 19.7,
   "moy10": 19.1,
-  "bpa_fwd": 424.49,
-  "date_edition": "2026-12-11",
-  "date_cours": "2026-12-10",
-  "date_cours_estimee": false,
+  "bpa_fwd": 425.83,
+  "date_edition": "2026-12-18",
+  "date_cours": "2026-12-17",
+  "date_cours_estimee": true,
   "manuel": false,
   "etat": "ok"
  }
