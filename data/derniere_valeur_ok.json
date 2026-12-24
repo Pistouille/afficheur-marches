@@ -291,9 +291,9 @@
   "etat": "ok"
  },
  "us10": {
-  "niveau": 5.028,
+  "niveau": 5.032,
   "var_pb": 0,
-  "date": "2026-12-24T19:30",
+  "date": "2026-12-24T19:45",
   "etat": "ok"
  },
  "vix": {
@@ -309,9 +309,9 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0711,
-  "var_pct": 0.08,
-  "date": "2026-12-24T19:45",
+  "niveau": 1.07,
+  "var_pct": -0.03,
+  "date": "2026-12-24T23:15",
   "etat": "ok"
  },
  "brent": {
