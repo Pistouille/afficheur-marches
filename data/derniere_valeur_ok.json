@@ -298,8 +298,8 @@
  },
  "vix": {
   "niveau": 17.0,
-  "var_pct": 14.84,
-  "date": "2026-12-28T14:30",
+  "var_pct": 14.98,
+  "date": "2026-12-28T14:45",
   "etat": "ok"
  },
  "move": {
@@ -309,41 +309,39 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0675,
-  "var_pct": 0.0,
-  "date": "2026-12-28T14:45",
+  "niveau": 1.0673,
+  "var_pct": -0.01,
+  "date": "2026-12-28T15:00",
   "etat": "ok"
  },
  "brent": {
   "niveau": 88.8,
-  "var_pct": -2.18,
+  "var_pct": -2.15,
   "date": "2026-12-28T14:45",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3599.0,
-  "var_pct": -1.3,
+  "niveau": 3602.0,
+  "var_pct": -1.21,
   "date": "2026-12-28T14:45",
   "etat": "ok"
  },
  "bund10": {
-  "niveau": 3.32,
-  "var_pb": 1,
-  "date": "2026-12-23",
-  "note": "donnee quotidienne de la veille",
+  "niveau": 3.36,
+  "var_pb": 4,
+  "date": "2026-12-28",
   "etat": "ok"
  },
  "oat10": {
-  "niveau": 4.656,
-  "var_pb": 5,
-  "date": "2026-12-23",
-  "note": "donnee quotidienne de la veille",
+  "niveau": 4.711,
+  "var_pb": 6,
+  "date": "2026-12-28",
   "etat": "ok"
  },
  "oat_bund_pb": {
-  "niveau": 134,
-  "var_pb": 4,
-  "date": "2026-12-23",
+  "niveau": 135,
+  "var_pb": 1,
+  "date": "2026-12-28",
   "etat": "ok"
  },
  "eco_us": {
