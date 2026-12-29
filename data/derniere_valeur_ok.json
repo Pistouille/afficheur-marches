@@ -1,9 +1,9 @@
 {
  "indice:MSCI Europe": {
   "nom": "MSCI Europe",
-  "niveau": 108.2,
-  "var_j": 0.76,
-  "ytd": 15.11,
+  "niveau": 108.02,
+  "var_j": 0.6,
+  "ytd": 14.91,
   "serie_ytd": [
    0.0,
    0.64,
@@ -65,9 +65,9 @@
    14.23,
    11.89,
    10.66,
-   15.11
+   14.91
   ],
-  "date": "2026-12-28T17:15",
+  "date": "2026-12-29T14:00",
   "proxy": "ETF iShares Core MSCI Europe EUR (Acc), Xetra : dividendes reinvestis",
   "devise": "EUR",
   "etat": "ok"
@@ -219,9 +219,9 @@
  },
  "indice:MSCI EM": {
   "nom": "MSCI EM",
-  "niveau": 55.74,
-  "var_j": 0.91,
-  "ytd": 6.25,
+  "niveau": 55.78,
+  "var_j": -0.05,
+  "ytd": 6.33,
   "serie_ytd": [
    0.0,
    2.0,
@@ -283,9 +283,9 @@
    6.65,
    2.84,
    5.09,
-   6.25
+   6.33
   ],
-  "date": "2026-12-24T13:15",
+  "date": "2026-12-29T13:45",
   "proxy": "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis",
   "devise": "USD",
   "etat": "ok"
@@ -297,9 +297,9 @@
   "etat": "ok"
  },
  "vix": {
-  "niveau": 15.4,
-  "var_pct": 4.12,
-  "date": "2026-12-28T22:00",
+  "niveau": 15.8,
+  "var_pct": 2.4,
+  "date": "2026-12-29T14:00",
   "etat": "ok"
  },
  "move": {
@@ -310,20 +310,20 @@
  },
  "eurusd": {
   "niveau": 1.0668,
-  "var_pct": -0.06,
-  "date": "2026-12-29T04:30",
+  "var_pct": -0.29,
+  "date": "2026-12-29T14:15",
   "etat": "ok"
  },
  "brent": {
-  "niveau": 88.9,
-  "var_pct": -2.13,
-  "date": "2026-12-29T04:15",
+  "niveau": 87.8,
+  "var_pct": -2.57,
+  "date": "2026-12-29T14:00",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3620.0,
-  "var_pct": -0.73,
-  "date": "2026-12-29T04:15",
+  "niveau": 3602.0,
+  "var_pct": -0.02,
+  "date": "2026-12-29T14:00",
   "etat": "ok"
  },
  "bund10": {
