@@ -219,9 +219,9 @@
  },
  "indice:MSCI EM": {
   "nom": "MSCI EM",
-  "niveau": 55.24,
-  "var_j": -1.02,
-  "ytd": 5.3,
+  "niveau": 55.74,
+  "var_j": 0.91,
+  "ytd": 6.25,
   "serie_ytd": [
    0.0,
    2.0,
@@ -283,9 +283,9 @@
    6.65,
    2.84,
    5.09,
-   5.3
+   6.25
   ],
-  "date": "2026-12-28T17:30",
+  "date": "2026-12-24T13:15",
   "proxy": "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis",
   "devise": "USD",
   "etat": "ok"
@@ -309,33 +309,35 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0673,
-  "var_pct": -0.01,
-  "date": "2026-12-29T00:30",
+  "niveau": 1.0668,
+  "var_pct": -0.06,
+  "date": "2026-12-29T04:30",
   "etat": "ok"
  },
  "brent": {
-  "niveau": 88.0,
-  "var_pct": -3.06,
-  "date": "2026-12-29T00:15",
+  "niveau": 88.9,
+  "var_pct": -2.13,
+  "date": "2026-12-29T04:15",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3615.0,
-  "var_pct": -0.88,
-  "date": "2026-12-29T00:30",
+  "niveau": 3620.0,
+  "var_pct": -0.73,
+  "date": "2026-12-29T04:15",
   "etat": "ok"
  },
  "bund10": {
   "niveau": 3.36,
   "var_pb": 4,
   "date": "2026-12-28",
+  "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat10": {
   "niveau": 4.711,
   "var_pb": 6,
   "date": "2026-12-28",
+  "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat_bund_pb": {
