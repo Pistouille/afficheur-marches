@@ -1,9 +1,9 @@
 {
  "indice:MSCI Europe": {
   "nom": "MSCI Europe",
-  "niveau": 108.2,
-  "var_j": 0.15,
-  "ytd": 15.11,
+  "niveau": 108.22,
+  "var_j": 0.17,
+  "ytd": 15.13,
   "serie_ytd": [
    0.0,
    0.64,
@@ -65,7 +65,7 @@
    13.83,
    11.62,
    13.02,
-   15.11
+   15.13
   ],
   "date": "2026-12-30T13:15",
   "proxy": "ETF iShares Core MSCI Europe EUR (Acc), Xetra : dividendes reinvestis",
@@ -317,33 +317,31 @@
  "brent": {
   "niveau": 85.1,
   "var_pct": -4.76,
-  "date": "2026-12-30T13:15",
+  "date": "2026-12-30T13:30",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3544.0,
-  "var_pct": -0.56,
-  "date": "2026-12-30T13:15",
+  "niveau": 3540.0,
+  "var_pct": -0.69,
+  "date": "2026-12-30T13:30",
   "etat": "ok"
  },
  "bund10": {
-  "niveau": 3.4,
-  "var_pb": 4,
-  "date": "2026-12-29",
-  "note": "donnee quotidienne de la veille",
+  "niveau": 3.38,
+  "var_pb": -2,
+  "date": "2026-12-30",
   "etat": "ok"
  },
  "oat10": {
-  "niveau": 4.757,
-  "var_pb": 5,
-  "date": "2026-12-29",
-  "note": "donnee quotidienne de la veille",
+  "niveau": 4.751,
+  "var_pb": -1,
+  "date": "2026-12-30",
   "etat": "ok"
  },
  "oat_bund_pb": {
-  "niveau": 136,
+  "niveau": 137,
   "var_pb": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "etat": "ok"
  },
  "eco_us": {
