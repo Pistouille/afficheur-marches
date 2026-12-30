@@ -309,14 +309,14 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0626,
-  "var_pct": -0.68,
+  "niveau": 1.063,
+  "var_pct": -0.64,
   "date": "2026-12-30T02:45",
   "etat": "ok"
  },
  "brent": {
   "niveau": 86.7,
-  "var_pct": -3.83,
+  "var_pct": -3.87,
   "date": "2026-12-30T02:30",
   "etat": "ok"
  },
@@ -330,12 +330,14 @@
   "niveau": 3.4,
   "var_pb": 4,
   "date": "2026-12-29",
+  "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat10": {
   "niveau": 4.757,
   "var_pb": 5,
   "date": "2026-12-29",
+  "note": "donnee quotidienne de la veille",
   "etat": "ok"
  },
  "oat_bund_pb": {
