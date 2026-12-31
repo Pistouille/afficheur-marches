@@ -297,8 +297,8 @@
   "etat": "ok"
  },
  "vix": {
-  "niveau": 17.8,
-  "var_pct": 6.0,
+  "niveau": 17.9,
+  "var_pct": 6.3,
   "date": "2026-12-31T13:30",
   "etat": "ok"
  },
@@ -309,8 +309,8 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.0588,
-  "var_pct": -0.39,
+  "niveau": 1.0591,
+  "var_pct": -0.36,
   "date": "2026-12-31T13:45",
   "etat": "ok"
  },
