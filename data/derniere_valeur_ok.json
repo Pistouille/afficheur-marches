@@ -103,10 +103,10 @@
   "nom": "MSCI EM",
   "niveau": 55.51,
   "var_j": 0.53,
-  "ytd": 0.53,
+  "ytd": -0.13,
   "serie_ytd": [
    0.0,
-   0.53
+   -0.13
   ],
   "date": "2026-12-31T13:15",
   "proxy": "ETF iShares MSCI EM USD (Acc), Londres : dividendes reinvestis",
@@ -132,20 +132,20 @@
   "etat": "ok"
  },
  "eurusd": {
-  "niveau": 1.054,
-  "var_pct": -0.84,
-  "date": "2026-12-31T23:15",
+  "niveau": 1.0552,
+  "var_pct": -0.73,
+  "date": "2027-01-01T05:15",
   "etat": "ok"
  },
  "brent": {
   "niveau": 90.3,
-  "var_pct": 3.71,
+  "var_pct": 3.79,
   "date": "2026-12-31T01:00",
   "etat": "ok"
  },
  "or": {
-  "niveau": 3589.0,
-  "var_pct": 1.56,
+  "niveau": 3597.0,
+  "var_pct": 1.79,
   "date": "2026-12-31T01:00",
   "etat": "ok"
  },
